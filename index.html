@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rage Against The Machine — Fanpage</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Fanpage não oficial do Rage Against The Machine: histórico, integrantes, discografia e galeria de imagens." />
+</head>
+<body>
+  <!-- Botão de acessibilidade -->
+  <div class="accessibility-widget" id="accessibility-widget">
+    <button id="accessibility-btn" aria-label="Abrir menu de acessibilidade">♿</button>
+    <div class="accessibility-menu" id="accessibility-menu" hidden>
+      <button id="toggle-contrast">Alto contraste</button>
+      <button id="toggle-font">Aumentar letras</button>
+      <button id="toggle-descriptions">Descrição das imagens</button>
+    </div>
+  </div>
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="#top" aria-label="Rage Against The Machine — início">RATM</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">☰</button>
+      <ul id="menu" class="menu">
+        <li><a href="#historia">História</a></li>
+        <li><a href="#integrantes">Integrantes</a></li>
+        <li><a href="#discos">Discografia</a></li>
+        <li><a href="#galeria">Imagens</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero container">
+      <h1>Rage Against The Machine</h1>
+      <p class="subtitle">Rock, rap e protesto — desde 1991.</p>
+      <a href="#historia" class="btn">Conheça a história</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="historia" class="section container">
+      <h2>Breve histórico</h2>
+      <p>
+        O <strong>Rage Against The Machine</strong> é uma banda formada em 1991 em Los Angeles,
+        conhecida por combinar rap, metal e funk com letras de forte cunho político. A formação
+        clássica reúne <em>Zack de la Rocha</em> (vocal), <em>Tom Morello</em> (guitarra),
+        <em>Tim Commerford</em> (baixo) e <em>Brad Wilk</em> (bateria).
+      </p>
+      <p>
+        O álbum de estreia, <em>Rage Against the Machine</em> (1992), trouxe faixas como
+        “Killing in the Name”. Em seguida vieram <em>Evil Empire</em> (1996) e
+        <em>The Battle of Los Angeles</em> (1999), consolidando o impacto cultural e musical do grupo.
+        Em 2000, lançaram <em>Renegades</em>, com releituras de artistas que os influenciaram.
+        Entre hiatos e reuniões, a banda manteve presença marcante em festivais e turnês, sempre
+        alinhando música e ativismo.
+      </p>
+    </section>
+
+    <section id="integrantes" class="section section-alt">
+      <div class="container">
+        <h2>Integrantes</h2>
+        <div class="grid cards">
+          <article class="card">
+            <h3>Zack de la Rocha</h3>
+            <p>Vocal — letras combativas e flow marcante.</p>
+          </article>
+          <article class="card">
+            <h3>Tom Morello</h3>
+            <p>Guitarra — timbres experimentais e técnicas inovadoras.</p>
+          </article>
+          <article class="card">
+            <h3>Tim Commerford</h3>
+            <p>Baixo — grooves pesados e precisão rítmica.</p>
+          </article>
+          <article class="card">
+            <h3>Brad Wilk</h3>
+            <p>Bateria — pegada firme e pulsação hipnótica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="discos" class="section container">
+      <h2>Discografia (destaques)</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="1992">1992</time>
+          <div>
+            <h3>Rage Against the Machine</h3>
+            <p>Álbum de estreia com hinos de protesto e riffs icônicos.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <time datetime="1996">1996</time>
+          <div>
+            <h3>Evil Empire</h3>
+            <p>Som mais encorpado, letras afiadas e sucesso mundial.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <time datetime="1999">1999</time>
+          <div>
+            <h3>The Battle of Los Angeles</h3>
+            <p>Produção intensa e crítica social em alta voltagem.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2000">2000</time>
+          <div>
+            <h3>Renegades</h3>
+            <p>Álbum de covers celebrando influências da banda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section section-alt">
+      <div class="container">
+        <h2>Galeria de imagens</h2>
+        <p class="muted">Clique para ampliar.</p>
+
+        <!--
+          Dica: substitua os src abaixo por imagens suas (pasta /images).
+          Ex.: <img src="images/ratm-show-1.jpg" alt="RATM ao vivo em festival">
+          As URLs abaixo são exemplos usando imagens públicas de bancos/CC.
+        -->
+        <div class="gallery" role="list">
+          <figure class="gallery-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=900&q=80"
+                 alt="Show de rock com luzes vermelhas" loading="lazy" />
+            <figcaption>Energia ao vivo</figcaption>
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?w=900&q=80"
+                 alt="Close de guitarra em palco" loading="lazy" />
+            <figcaption>Riffs e texturas</figcaption>
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=900&q=80"
+                 alt="Baixo elétrico sob holofotes" loading="lazy" />
+            <figcaption>Baixo pulsante</figcaption>
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwL4QOHmyFQldICpbDlW9cGdJpLEuXmehtrQ&s"
+                 alt="Bateria no palco" loading="lazy" />
+            <figcaption>Bateria em chamas</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Fanpage não oficial — conteúdo para fins educativos.</p>
+      <p><small>&copy; <span id="year"></span> — Feito com ♥</small></p>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Fechar">×</button>
+    <img class="lightbox-img" alt="" />
+    <figcaption class="lightbox-caption"></figcaption>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
